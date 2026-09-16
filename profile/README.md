@@ -4,6 +4,12 @@ PushToDisplay helps teams publish real-time updates to physical displays, dashbo
 
 Use PushToDisplay to turn live events into always-visible wallboard updates, from software releases to production lines, clinic queues, and field operations.
 
+## Get the App
+
+Turn any screen into a live display board — get the app on iOS and Android, or purchase the Business plan through Microsoft Azure Marketplace.
+
+[![Download on the App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/app/push-to-display/id6754677853) [![Get it on Google Play](https://raw.githubusercontent.com/pushtodisplay/.github/main/profile/assets/google-play-badge.png)](https://play.google.com/store/apps/details?id=com.pushtodisplay) [![Get it from Microsoft Azure Marketplace](https://raw.githubusercontent.com/pushtodisplay/.github/main/profile/assets/azure-marketplace.png)](https://marketplace.microsoft.com/en-us/product/saas/gobansource.pushtodisplay-v4)
+
 ## Open Source Repositories
 
 ### 1) pushtodisplay/action
@@ -36,11 +42,39 @@ Repository:
 
 - https://github.com/pushtodisplay/cli
 
+### 3) pushtodisplay/actions-dashboard
+
+GitHub Action for consolidating GitHub Actions job status into a live dashboard on PushToDisplay boards.
+
+Best for:
+
+- Live CI/CD status for multiple repositories and branches on one display
+- Job status updates (started, in progress, done, failed) without API tokens or extra permissions
+- Engineering hubs and office TVs tracking build and deployment health
+
+Repository:
+
+- https://github.com/pushtodisplay/actions-dashboard
+
+### 4) pushtodisplay/n8n-nodes-pushtodisplay
+
+n8n verified node for sending updates to PushToDisplay boards from any n8n workflow.
+
+Best for:
+
+- No-code and low-code automation workflows
+- Board updates driven by SaaS events, webhooks, and internal tools
+- AI agent and business workflow notifications on shared displays
+
+Repository:
+
+- https://github.com/pushtodisplay/n8n-nodes-pushtodisplay
+
 ## Why Teams Use PushToDisplay
 
 - Real-time visibility for engineering and frontline operations teams
 - Multi-panel board layouts for regional, service, or team-based views
-- Works with HTTP API, shell scripts, AI agent workflows, and GitHub Actions
+- Works with HTTP API, shell scripts, n8n, AI agent workflows, and GitHub Actions
 - Designed for status communication in technical and non-technical environments
 
 ## Common Use Cases
@@ -95,4 +129,6 @@ npx pushtodisplay mcp
 
 - Website: https://pushtodisplay.com
 - Action docs: https://github.com/pushtodisplay/action
+- Actions Dashboard docs: https://github.com/pushtodisplay/actions-dashboard
 - CLI docs: https://github.com/pushtodisplay/cli
+- n8n verified node: https://github.com/pushtodisplay/n8n-nodes-pushtodisplay
